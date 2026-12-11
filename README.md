@@ -3,10 +3,9 @@
 Dự án tham gia **Hội thi Thiết kế chủ đề tích hợp STEM / Dạy học số cấp Thành phố năm học 2026 – 2027**  
 *(Theo Kế hoạch số 12070/KH-SGDĐT của Sở Giáo dục và Đào tạo TP. Hồ Chí Minh)*
 
-* **Môn học:** Khoa học tự nhiên 7 (Phân môn Sinh học - Sinh lý thực vật)
-* **Bộ sách:** Kết nối tri thức với cuộc sống
-* **Bài học:** **Bài 23 - Một số yếu tố ảnh hưởng đến quang hợp**
-* **Giáo viên thực hiện:** Cô Thúy — Tổ Khoa học Tự nhiên
+* **Tên chủ đề dự thi:** **Ứng dụng quy luật quang hợp trong thiết kế không gian xanh và cải thiện vi khí hậu tại 4 không gian đặc trưng ở TP. Hồ Chí Minh**
+* **Bài dạy minh họa:** **Bài 23: Một số yếu tố ảnh hưởng đến quang hợp** *(Khoa học tự nhiên 7 - Bộ sách Kết nối tri thức với cuộc sống • Thời lượng: 02 tiết)*
+* **Giáo viên thực hiện:** Cô Mai Thuý Đức — Tổ Khoa học tự nhiên, Trường THCS Tân Tạo A
 
 ---
 
